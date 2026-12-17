@@ -68,9 +68,6 @@ With a background in software engineering and finance, I bridge the gap between 
 | Project | Stars | Description | Links |
 |---------|:-----:|-------------|-------|
 | **Mql5-Python-Integration** | ![Stars](https://img.shields.io/github/stars/Joaopeuko/Mql5-Python-Integration?style=flat-square) | MQL5 library enabling Python-based Expert Advisors for algorithmic trading | [![GitHub](https://img.shields.io/badge/GitHub-black)](https://github.com/Joaopeuko/Mql5-Python-Integration) |
-| **metatrader5EasyT** | ![Stars](https://img.shields.io/github/stars/Joaopeuko/metatrader5EasyT?style=flat-square) | MetaTrader 5 algorithmic trading made easy | [![Docs](https://img.shields.io/badge/Docs-blue)](https://joaopeuko.github.io/metatrader5EasyT/) [![PyPI](https://img.shields.io/pypi/v/metatrader5EasyT)](https://pypi.org/project/metatrader5EasyT/) |
-| **easyT** | ![Stars](https://img.shields.io/github/stars/Joaopeuko/easyT?style=flat-square) | Core trading framework supporting multiple platforms | [![Docs](https://img.shields.io/badge/Docs-blue)](https://joaopeuko.github.io/easyT/) [![PyPI](https://img.shields.io/pypi/v/easyT)](https://pypi.org/project/easyT/) |
-| **binanceSpotEasyT** | ![Stars](https://img.shields.io/github/stars/Joaopeuko/binanceSpotEasyT?style=flat-square) | Binance Spot trading integration | [![Docs](https://img.shields.io/badge/Docs-blue)](https://joaopeuko.github.io/binanceSpotEasyT/) [![PyPI](https://img.shields.io/pypi/v/binanceSpotEasyT)](https://pypi.org/project/binanceSpotEasyT/) |
 
 ---
 
